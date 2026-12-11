@@ -1,0 +1,23 @@
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 测试与界面检查输出（保留测试源码和人工测试清单）
+tests/*.png
+tests/auto-test-results*.txt
+.playwright-mcp/
+
+# 设计初稿与生成脚本输出
+icons/icon-source.png
+icons/brand-preview.png
+
+# 本地发布包与临时文件
+dist/
+*.zip
+*.crx
+*.pem
+*.log
+node_modules/

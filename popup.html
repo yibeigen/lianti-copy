@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:;">
+  <title>链题复制</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="bar">
+    <img class="bar-icon" src="icons/brand-32.png" alt="">
+    <span class="bar-name">链题复制</span>
+    <span id="shortcut-value" class="shortcut-value">读取中</span>
+    <button id="settings-link" class="bar-btn" type="button" title="修改快捷键">设置</button>
+  </header>
+
+  <main class="content">
+    <section class="page-card">
+      <label class="sr-only" for="title-input">网页标题</label>
+      <input type="text" id="title-input" class="title-input" placeholder="正在获取网页标题..." autocomplete="off" spellcheck="false">
+      <div class="url-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        <label class="sr-only" for="url-input">网页网址</label>
+        <input type="text" id="url-input" class="url-input" placeholder="正在获取完整网址..." autocomplete="off" spellcheck="false">
+      </div>
+      <span id="page-state" class="state-note" style="display:none">未获取到当前标签页</span>
+    </section>
+
+    <div class="pills" role="radiogroup" aria-label="复制格式">
+      <label class="pill"><input type="radio" name="format" value="title-url" checked><span>标题＋网址</span></label>
+      <label class="pill"><input type="radio" name="format" value="url-only"><span>仅网址</span></label>
+      <label class="pill"><input type="radio" name="format" value="markdown"><span>Markdown</span></label>
+    </div>
+
+    <pre id="copy-preview" class="preview">正在准备...</pre>
+    <span id="char-count" class="char-count" hidden></span>
+
+    <button id="copy-btn" class="copy-btn" disabled>
+      <span class="btn-text">复制</span>
+      <span class="button-arrow" aria-hidden="true">→</span>
+    </button>
+
+    <p id="shortcut-help" class="shortcut-help" hidden></p>
+    <p class="foot-note">本地运行 · 不收集数据 · 无广告</p>
+    <div class="foot-link">
+      <button id="repo-link" class="link-btn" type="button">GitHub 仓库</button>
+      <span class="sep">·</span>
+      <span class="author">作者 yibeigen</span>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

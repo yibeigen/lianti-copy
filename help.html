@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>链题复制 · 使用说明</title>
+  <style>
+    :root { --bg:#FDFAE7; --text:#111111; --accent:#1E2BFA; --muted:#6B6B6B; --light:#9A9A9A; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:Inter,"Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    .page { max-width:760px; margin:0 auto; padding:42px 24px 60px; }
+    header { display:flex; align-items:center; gap:16px; margin-bottom:28px; }
+    header img { width:64px; height:64px; }
+    h1 { font-size:26px; letter-spacing:-.02em; }
+    header p { color:var(--muted); font-size:14px; }
+    section { padding:20px 24px; margin-bottom:16px; border:1px solid rgba(30,43,250,.2); border-radius:14px; background:rgba(30,43,250,.04); }
+    h2 { font-size:16px; margin-bottom:10px; }
+    p,li { font-size:14px; }
+    ol,ul { padding-left:22px; margin:8px 0; }
+    li { margin:5px 0; }
+    code,kbd { padding:1px 6px; border:1px solid rgba(30,43,250,.2); border-radius:5px; background:rgba(30,43,250,.08); color:var(--accent); font:12px Consolas,monospace; }
+    .split_highlight { margin-top:12px; padding:10px 14px; border-left:3px solid var(--accent); border-radius:0 8px 8px 0; background:rgba(30,43,250,.08); font-size:13px; }
+    .muted { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="icons/brand-128.png" alt="链题复制图标">
+      <div><h1>链题复制</h1><p>网页标题和网址，一次复制。粘贴到微信、QQ、文档或笔记中直接使用。</p></div>
+    </header>
+
+    <section>
+      <h2>一、三种用法</h2>
+      <ol>
+        <li><strong>点击插件图标</strong>：确认或修改标题、网址，选择格式后点“复制到剪贴板”。</li>
+        <li><strong>快捷键</strong>：新安装建议 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Y</kbd>，直接复制“标题＋网址”，图标显示 ✓ 或 ✕。</li>
+        <li><strong>网页右键</strong>：选择“复制标题和网址”。</li>
+      </ol>
+      <p class="muted">快捷键与右键固定使用默认格式；其他格式请在弹窗中选择。</p>
+    </section>
+
+    <section>
+      <h2>二、复制格式</h2>
+      <ul>
+        <li><strong>标题＋网址</strong>：标题一行、网址一行，适合聊天和文档。</li>
+        <li><strong>仅网址</strong>：只复制完整链接，不擅自删除网址参数。</li>
+        <li><strong>Markdown</strong>：复制为 <code>[标题](网址)</code>，适合笔记和文档。</li>
+      </ul>
+      <p>弹窗会显示复制预览，并自动记住上次选择的格式。</p>
+    </section>
+
+    <section>
+      <h2>三、本地安装与更新</h2>
+      <ol>
+        <li>Chrome 打开 <code>chrome://extensions</code>；Edge 打开 <code>edge://extensions</code>。</li>
+        <li>开启“开发者模式”，点击“加载已解压的扩展程序”，选择包含 <code>manifest.json</code> 的文件夹。</li>
+        <li>已经安装旧版时，在扩展管理页找到本插件，点击“重新加载／刷新”，然后重新打开弹窗。</li>
+      </ol>
+      <div class="split_highlight">建议把插件固定到浏览器工具栏。更新本地文件后必须“重新加载”，否则浏览器仍可能运行旧代码。</div>
+    </section>
+
+    <section>
+      <h2>四、快捷键没反应怎么办</h2>
+      <ol>
+        <li>打开弹窗，查看“快捷键”一栏显示的是实际按键，还是“未设置”。</li>
+        <li>点击“去设置”，找到“链题复制”，手动输入 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Y</kbd>。</li>
+        <li>若已经被其他扩展或软件占用，请换一个组合键。</li>
+        <li>回到普通网页测试；浏览器设置页、新标签页、商店等内部页面可能不支持。</li>
+      </ol>
+      <div class="split_highlight">旧版本已经绑定过快捷键时，浏览器可能保留旧设置，不会自动改成新建议键。请在快捷键设置页确认，不要只看插件说明。</div>
+    </section>
+
+    <section>
+      <h2>五、隐私与权限</h2>
+      <p>插件完全本地运行，不主动联网、不上传网页信息、不读取剪贴板历史、无账号、无广告。只在你主动点击图标、使用快捷键或右键菜单时处理当前标签页标题和网址。</p>
+      <p class="muted">快捷键／右键复制使用系统剪贴板接口；旧版 Chromium 可能使用扩展自己的离屏文档，必要时才回退为当前网页内复制。</p>
+    </section>
+  </div>
+</body>
+</html>

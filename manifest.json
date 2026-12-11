@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "链题复制｜网页标题和网址",
+  "version": "1.0.0",
+  "description": "一键复制当前网页标题和网址，支持普通、仅网址、Markdown 三种格式，不联网、无广告。",
+  "icons": {
+    "16": "icons/brand-16.png",
+    "32": "icons/brand-32.png",
+    "48": "icons/brand-48.png",
+    "128": "icons/brand-128.png"
+  },
+  "action": {
+    "default_title": "链题复制：复制网页标题和网址",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["activeTab", "clipboardWrite", "scripting", "storage", "contextMenus", "offscreen"],
+  "commands": {
+    "copy-title-url": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "复制当前网页标题和网址"
+    }
+  }
+}
