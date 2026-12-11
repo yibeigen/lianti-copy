@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icons/brand-128.png" alt="链题复制图标" width="96" height="96">
+</p>
+
 # 链题复制
 
 > 网页标题和网址，一次复制。
@@ -15,15 +19,17 @@
 - 复制后显示成功／失败状态。
 - 本地运行，不主动联网，不上传网页信息，不读取剪贴板历史。
 
-## 安装
+## 安装与使用
 
-1. Chrome 打开 `chrome://extensions`；Edge 打开 `edge://extensions`。
-2. 开启“开发者模式”。
-3. 点击“加载已解压的扩展程序”，选择本仓库根目录（包含 `manifest.json` 的目录）。
-4. 打开一个普通网页，点击“链题复制”图标。
-5. 建议将插件固定到浏览器工具栏。
+1. 打开 `edge://extensions`（Chrome 为 `chrome://extensions`），开启“开发人员模式”，点击“加载解压缩的扩展”，选择本仓库根目录（包含 `manifest.json` 的目录）。
 
-修改本地源码后，请在扩展管理页点击“重新加载／刷新”，再重新打开弹窗。
+   ![在扩展管理页点击“加载解压缩的扩展”](docs/images/install.png)
+
+2. 打开任意普通网页，点击工具栏中的“链题复制”图标，选择格式并确认预览，然后点击“复制标题 + 网址”。
+
+   ![在弹窗中选择格式并复制](docs/images/copy.png)
+
+建议将插件固定到浏览器工具栏。修改本地源码后，请在扩展管理页点击“重新加载／刷新”，再重新打开弹窗。
 
 ## 快捷键
 
@@ -81,7 +87,7 @@ help.html              首次安装的使用说明
 icons/                 正式图标与 SVG 源文件
 tests/                 自动化测试和人工测试清单
 tools/render_icons.py  PNG 图标生成脚本
-docs/                  开源与商店发布材料
+docs/                  发布文档与使用截图
 ```
 
 ## 自动化测试
@@ -100,11 +106,6 @@ node tests/run_tests.cjs
 
 - 项目仓库：https://github.com/yibeigen/lianti-copy
 - 问题反馈：https://github.com/yibeigen/lianti-copy/issues
-
-Edge 商店发布步骤与文案见：
-
-- [`docs/OPEN_SOURCE.md`](docs/OPEN_SOURCE.md)
-- [`docs/EDGE_STORE.md`](docs/EDGE_STORE.md)
 
 ## 浏览器兼容性
 
